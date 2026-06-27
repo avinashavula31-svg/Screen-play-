@@ -1,0 +1,6 @@
+{
+  "name": "True Victory Screenplay",
+  "description": "An interactive, beautifully styled screenplay reader and AI dialogue generator for 'True Victory', a sports drama exploring discipline, emotional control, and self-respect.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
